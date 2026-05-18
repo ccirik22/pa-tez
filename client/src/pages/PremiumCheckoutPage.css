@@ -1,0 +1,222 @@
+.premium-checkout-page {
+  min-height: 100vh;
+  padding: 32px 20px;
+  background: linear-gradient(135deg, #000000 0%, #0a0a1a 50%, #1a0a2e 100%);
+}
+
+.premium-checkout-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.premium-checkout-info,
+.premium-checkout-frame {
+  background: rgba(10, 10, 26, 0.9);
+  border: 1px solid rgba(192, 38, 255, 0.45);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 30px rgba(192, 38, 255, 0.2);
+}
+
+.premium-checkout-info {
+  padding: 24px;
+}
+
+.premium-steps {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.premium-step {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.premium-step-active {
+  border-color: rgba(192, 38, 255, 0.6);
+  color: #e77bff;
+  background: rgba(192, 38, 255, 0.18);
+}
+
+.premium-checkout-info h1 {
+  color: #df6cff;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.premium-checkout-info p {
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.5;
+}
+
+.premium-checkout-price {
+  margin: 20px 0;
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(192, 38, 255, 0.12);
+  border: 1px solid rgba(192, 38, 255, 0.35);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.premium-checkout-cancel-message {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 145, 0, 0.14);
+  border: 1px solid rgba(255, 145, 0, 0.45);
+  color: #ffd7a1;
+  font-size: 13px;
+}
+
+.price-label {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.price-value {
+  color: #ee8cff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.premium-checkout-benefits {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.premium-checkout-benefits li {
+  color: #ffffff;
+  font-size: 14px;
+  padding-left: 18px;
+  position: relative;
+}
+
+.premium-checkout-benefits li::before {
+  content: "•";
+  color: #e46dff;
+  position: absolute;
+  left: 0;
+}
+
+.premium-checkout-back {
+  display: inline-block;
+  color: #ea86ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.premium-checkout-back:hover {
+  color: #f6b4ff;
+}
+
+.premium-checkout-frame {
+  padding: 14px;
+  min-height: 760px;
+  background: radial-gradient(circle at top right, rgba(192, 38, 255, 0.16), rgba(8, 8, 18, 0.96) 45%);
+}
+
+.premium-checkout-frame-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  color: #f2ceff;
+  background: rgba(192, 38, 255, 0.18);
+  border: 1px solid rgba(192, 38, 255, 0.38);
+  border-radius: 999px;
+  padding: 6px 10px;
+  margin-bottom: 12px;
+}
+
+.secure-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #96ffbc;
+  box-shadow: 0 0 8px rgba(150, 255, 188, 0.7);
+}
+
+.stripe-embed-shell {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(192, 38, 255, 0.32);
+  box-shadow: 0 12px 30px rgba(130, 29, 187, 0.25);
+  background: #0d0f1f;
+}
+
+.stripe-embed-shell > div {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.stripe-form-shell {
+  padding: 18px;
+  background: linear-gradient(180deg, rgba(31, 22, 52, 0.98), rgba(18, 14, 34, 0.98));
+}
+
+.stripe-pay-button {
+  width: 100%;
+  margin-top: 14px;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #b517ff, #ff4ef5);
+  cursor: pointer;
+}
+
+.stripe-pay-button:hover:not(:disabled) {
+  box-shadow: 0 10px 24px rgba(192, 38, 255, 0.45);
+}
+
+.stripe-pay-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.stripe-form-error {
+  margin-top: 10px;
+  color: #ff9ab7;
+  font-size: 13px;
+}
+
+.premium-checkout-error {
+  min-height: 680px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 10px;
+  color: #fff;
+}
+
+.premium-checkout-error h2 {
+  color: #ff6666;
+}
+
+.premium-checkout-error code {
+  color: #e46dff;
+}
+
+@media (max-width: 920px) {
+  .premium-checkout-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .premium-checkout-frame {
+    min-height: 680px;
+  }
+}

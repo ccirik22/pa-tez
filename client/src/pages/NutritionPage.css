@@ -1,0 +1,335 @@
+.nutrition-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #000000 0%, #0a0a1a 50%, #1a0a2e 100%);
+}
+
+.nutrition-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.nutrition-page h1 {
+  font-size: 42px;
+  color: #00ffff;
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.page-description {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+.nutrition-card {
+  background: rgba(10, 10, 26, 0.8);
+  border: 2px solid #00ffff;
+  border-radius: 15px;
+  padding: 24px;
+  margin-bottom: 24px;
+  backdrop-filter: blur(10px);
+}
+
+.nutrition-card h2 {
+  color: #00ffff;
+  font-size: 22px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.card-hint {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.body-status-card .body-metrics {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.bmi-value {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status-underweight {
+  background: rgba(255, 200, 0, 0.3);
+  color: #ffc800;
+  border: 1px solid #ffc800;
+}
+
+.status-normal {
+  background: rgba(0, 255, 0, 0.2);
+  color: #00ff00;
+  border: 1px solid #00ff00;
+}
+
+.status-overweight,
+.status-obese {
+  background: rgba(255, 100, 100, 0.3);
+  color: #ff6666;
+  border: 1px solid #ff6666;
+}
+
+.status-unknown {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.body-message {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  font-size: 15px;
+  margin: 0;
+}
+
+.nutrition-plan-card h2 {
+  margin-bottom: 16px;
+}
+
+.nutrition-plan-list {
+  margin: 0;
+  padding-left: 20px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.nutrition-plan-list li {
+  margin-bottom: 8px;
+}
+
+.bar-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.nutrition-input {
+  flex: 1;
+  padding: 12px 16px;
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.nutrition-input:focus {
+  outline: none;
+  border-color: #00ffff;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+.save-mini-button {
+  padding: 12px 20px;
+  background: rgba(0, 255, 255, 0.2);
+  border: 1px solid #00ffff;
+  color: #00ffff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.save-mini-button:hover:not(:disabled) {
+  background: rgba(0, 255, 255, 0.3);
+}
+
+.save-mini-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.bar-container {
+  height: 24px;
+  background: rgba(0, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 12px;
+  transition: width 0.4s ease;
+}
+
+.calorie-bar {
+  background: linear-gradient(90deg, #00ffff 0%, #00cccc 100%);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.water-bar {
+  background: linear-gradient(90deg, #0099ff 0%, #00ccff 100%);
+  box-shadow: 0 0 10px rgba(0, 153, 255, 0.5);
+}
+
+.bar-label {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Örnek yemek listesi */
+.meal-plan-card .card-hint {
+  margin-bottom: 16px;
+}
+
+.generate-meal-plan-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #00ffff 0%, #00cccc 100%);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.generate-meal-plan-button:hover {
+  background: linear-gradient(135deg, #00cccc 0%, #00ffff 100%);
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.4);
+}
+
+.generate-meal-plan-button.secondary {
+  margin-top: 16px;
+  background: rgba(0, 255, 255, 0.2);
+  color: #00ffff;
+}
+
+.generate-meal-plan-button.secondary:hover {
+  background: rgba(0, 255, 255, 0.3);
+}
+
+.meal-plan-loading {
+  color: #00ffff;
+  text-align: center;
+  padding: 24px;
+  font-size: 16px;
+}
+
+.meal-plan-error {
+  color: #ff6666;
+  padding: 12px;
+  margin: 0;
+}
+
+.meal-plan-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.meal-block {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+}
+
+.meal-block:last-of-type {
+  border-bottom: none;
+}
+
+.meal-name {
+  color: #00ffff;
+  font-size: 18px;
+  margin: 0 0 10px 0;
+}
+
+.meal-items {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px 0;
+}
+
+.meal-items li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+}
+
+.meal-calories {
+  color: #00ffff;
+  font-weight: 600;
+  margin-left: 12px;
+}
+
+.meal-total {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.meal-plan-total-hint {
+  margin: 16px 0 0 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+}
+
+.page-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #000000 0%, #0a0a1a 50%, #1a0a2e 100%);
+}
+
+.loading-spinner {
+  color: #00ffff;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+body.premium-user .nutrition-page h1,
+body.premium-user .nutrition-card h2,
+body.premium-user .meal-name,
+body.premium-user .meal-calories,
+body.premium-user .meal-plan-loading {
+  color: #e987ff;
+  text-shadow: none;
+}
+
+body.premium-user .nutrition-card {
+  border-color: #c026ff;
+  box-shadow: 0 8px 24px rgba(192, 38, 255, 0.16);
+}
+
+body.premium-user .nutrition-input {
+  border-color: rgba(192, 38, 255, 0.42);
+  background: rgba(192, 38, 255, 0.08);
+}
+
+body.premium-user .save-mini-button,
+body.premium-user .generate-meal-plan-button.secondary {
+  border-color: #c026ff;
+  background: rgba(192, 38, 255, 0.2);
+  color: #e987ff;
+}
+
+body.premium-user .generate-meal-plan-button {
+  background: linear-gradient(135deg, #b517ff 0%, #ff4ef5 100%);
+  color: #fff;
+}
